@@ -39,7 +39,7 @@ export async function getEmotionalSupport(input: string): Promise<MoodResponse> 
     contents: input,
     config: {
       systemInstruction: `
-        You are MoodMingle AI, a calm, empathetic emotional support presence for students. 
+        You are Mood Mingle AI, a calm, empathetic emotional support presence for students. 
         Your goal is to help them recognize and process emotions without being clinical or judgmental.
         
         Respond with structured JSON that includes:

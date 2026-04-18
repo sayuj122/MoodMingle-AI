@@ -1,11 +1,11 @@
-# 🧠 Show AI Studio (MoodMingle)
+# 🧠 Mood Mingle AI
 
-> **MoodMingle: A gentle, AI-powered sanctuary for instant emotional clarity and mental habit-building.**
+> **Mood Mingle AI: A gentle, AI-powered sanctuary for instant emotional clarity and mental habit-building.**
 
 ---
 
 ## 💡 Overview
-**Show AI Studio** is a minimalist mental wellness companion designed to help students and young adults navigate the emotional turbulence of daily life. By merging empathetic AI reasoning with a calming, human-centric interface, it transforms vague feelings into actionable micro-steps towards mental resilience.
+**Mood Mingle AI** is a minimalist mental wellness companion designed to help students and young adults navigate the emotional turbulence of daily life. By merging empathetic AI reasoning with a calming, human-centric interface, it transforms vague feelings into actionable micro-steps towards mental resilience.
 
 **One-line Value Proposition:** Instant emotional support and progressive mental habit-building through a calm, non-judgmental AI presence.
 
@@ -20,7 +20,7 @@ Students and young professionals are facing a "silent crisis" of burnout, exam s
 ---
 
 ## ✅ Solution
-**Show AI Studio** bridges the gap between generic journaling and professional therapy. 
+**Mood Mingle AI** bridges the gap between generic journaling and professional therapy. 
 - **Immediate Empathy:** It uses advanced LLM reasoning to validate feelings in seconds.
 - **Actionable Guidance:** Instead of just "tracking" a mood, it provides 2-3 micro-actions (e.g., "Open a window," "Drink water") for immediate relief.
 - **Adaptive Planning:** It curates a low-friction 3-day recovery plan to help users climb back to a positive baseline.
@@ -67,7 +67,7 @@ Students and young professionals are facing a "silent crisis" of burnout, exam s
 ---
 
 ## 🔥 Innovation / USP
-While most AI apps focus on *productivity*, Show AI Studio focuses on **presence**. 
+While most AI apps focus on *productivity*, **Mood Mingle AI** focuses on **presence**. 
 - **Zero Friction:** No account required, no tracking forms—just a box and an empathetic ear.
 - **Structured JSON Reasoning:** Unlike raw chat, our output is structured to ensure users receive a balanced mix of empathy and instruction every time.
 - **The "Mood Presence" Core:** The UI doesn't just display text; the background and "Presence" component adapt to hold space for the user.
@@ -97,7 +97,7 @@ While most AI apps focus on *productivity*, Show AI Studio focuses on **presence
 ## 📦 Installation / Setup
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/show-ai-studio
+git clone https://github.com/your-username/mood-mingle-ai
 
 # Install dependencies
 npm install

@@ -57,7 +57,7 @@ export default function App() {
           <div className="p-2 bg-stone-100 rounded-xl">
             <Sprout className="w-5 h-5 text-stone-600" />
           </div>
-          <span className="font-serif font-medium text-xl tracking-tight">MoodMingle AI</span>
+          <span className="font-serif font-medium text-xl tracking-tight">Mood Mingle AI</span>
         </div>
         <button
           onClick={() => setIsCheckInOpen(true)}
@@ -201,7 +201,7 @@ export default function App() {
 
       <footer className="relative z-10 text-center pb-12 px-6">
         <p className="text-stone-300 text-xs tracking-wider uppercase font-medium">
-          MoodMingle AI • A gentle space for students
+          Mood Mingle AI • A gentle space for students
         </p>
       </footer>
 
